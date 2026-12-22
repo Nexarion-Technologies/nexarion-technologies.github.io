@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexarion Technologies — Engineering Proof</title>
+  <meta name="description" content="Inspectable engineering patterns from Nexarion Technologies: the Keystone operating model, four public demos built on synthetic data, and a published boundary between public proof and private operations.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nexarion Technologies — Engineering Proof">
+  <meta property="og:description" content="Keystone operating model, four public synthetic-data demos, and a clear public/private publication boundary.">
+  <meta property="og:image" content="https://nexarion-technologies.github.io/assets/brand/og-proof-site.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/keystone.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Nexarion Technologies engineering proof — top"><span class="mark" aria-hidden="true"></span><span>Nexarion <em>Proof</em></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <a href="#keystone">Keystone</a>
+        <a href="#proof">Proof</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#boundary">Boundary</a>
+        <a class="nav-cta" href="https://github.com/Nexarion-Technologies" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Nexarion Technologies, LLC · Engineering proof</p>
+          <h1>Operations that behave like a system, <span class="accent">shown with evidence.</span></h1>
+          <p class="lede">A public, inspectable look at how Nexarion designs controlled automation: the Keystone operating model, four runnable demos, and an explicit boundary between what is published and what stays private.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#keystone">Explore Keystone</a>
+            <a class="btn btn-ghost" href="#proof">See the proof</a>
+          </div>
+        </div>
+        <aside class="ledger" aria-label="Illustrative publication contract">
+          <p class="ledger-title">publication.contract <span>illustrative</span></p>
+<pre><code><span class="k">data</span>        = <span class="v">synthetic</span>
+<span class="k">authority</span>   = <span class="v">read-only</span>
+<span class="k">provenance</span>  = <span class="v">source id + revision + sha-256</span>
+<span class="k">failure</span>     = <span class="v">explicit, never silent</span>
+<span class="k">secrets</span>     = <span class="v">none</span>
+<span class="k">private ops</span> = <span class="v">not published</span></code></pre>
+        </aside>
+      </div>
+      <div class="wrap stats" role="list">
+        <div role="listitem"><strong>4</strong><span>public demo repositories</span></div>
+        <div role="listitem"><strong>100%</strong><span>synthetic data</span></div>
+        <div role="listitem"><strong>MIT</strong><span>licensed demo code</span></div>
+        <div role="listitem"><strong>Read-only</strong><span>public authority by default</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="keystone" data-keystone aria-labelledby="keystone-h">
+      <div class="wrap">
+        <p class="eyebrow">Interactive overview</p>
+        <h2 id="keystone-h">Keystone: connecting intent to controlled execution</h2>
+        <p class="lede">Keystone is Nexarion's operating-model framework for connecting business intent to controlled technical execution. Select a layer to see its role, the public-safe design principles behind it, and the proof that demonstrates it.</p>
+        <p class="fine">This is a public summary of the operating model, not a specification. Detailed internal specifications, project taxonomy and client adaptations remain proprietary.</p>
+
+        <div class="kn-grid">
+          <div class="kn-diagram">
+            <svg class="kn-svg" viewBox="0 0 900 420" role="group" aria-label="Keystone operating-model loop: six layers connected in a cycle" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="kn-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="kn-arrowhead"/></marker></defs>
+  <path class="kn-link" d="M270 120 H325" marker-end="url(#kn-arrow)"/>
+  <path class="kn-link" d="M575 120 H630" marker-end="url(#kn-arrow)"/>
+  <path class="kn-link" d="M755 170 V250" marker-end="url(#kn-arrow)"/>
+  <path class="kn-link" d="M630 300 H575" marker-end="url(#kn-arrow)"/>
+  <path class="kn-link" d="M325 300 H270" marker-end="url(#kn-arrow)"/>
+  <path class="kn-link kn-return" d="M145 250 V170" marker-end="url(#kn-arrow)"/>
+  <text class="kn-loop-label" x="450" y="215" text-anchor="middle">continuous feedback loop</text>
+  <g class="kn" data-layer="intent" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 1: Intent">
+    <rect x="20" y="70" width="250" height="100" rx="14"/>
+    <circle cx="50" cy="102" r="16"/><text class="kn-num" x="50" y="108" text-anchor="middle">1</text>
+    <text class="kn-title" x="78" y="120"><tspan x="78" dy="0">Intent</tspan></text>
+    <text class="kn-sub" x="78" y="158">what the business needs</text>
+  </g>
+  <g class="kn" data-layer="policy" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 2: Knowledge and policy">
+    <rect x="325" y="70" width="250" height="100" rx="14"/>
+    <circle cx="355" cy="102" r="16"/><text class="kn-num" x="355" y="108" text-anchor="middle">2</text>
+    <text class="kn-title" x="383" y="104"><tspan x="383" dy="0">Knowledge</tspan><tspan x="383" dy="25">&amp; policy</tspan></text>
+    <text class="kn-sub" x="383" y="158">reviewable controls</text>
+  </g>
+  <g class="kn" data-layer="platforms" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 3: Secure platforms and services">
+    <rect x="630" y="70" width="250" height="100" rx="14"/>
+    <circle cx="660" cy="102" r="16"/><text class="kn-num" x="660" y="108" text-anchor="middle">3</text>
+    <text class="kn-title" x="688" y="104"><tspan x="688" dy="0">Secure platforms</tspan><tspan x="688" dy="25">&amp; services</tspan></text>
+    <text class="kn-sub" x="688" y="158">enforced boundaries</text>
+  </g>
+  <g class="kn" data-layer="workflow" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 4: Workflow orchestration">
+    <rect x="630" y="250" width="250" height="100" rx="14"/>
+    <circle cx="660" cy="282" r="16"/><text class="kn-num" x="660" y="288" text-anchor="middle">4</text>
+    <text class="kn-title" x="688" y="284"><tspan x="688" dy="0">Workflow</tspan><tspan x="688" dy="25">orchestration</tspan></text>
+    <text class="kn-sub" x="688" y="338">explicit outcomes</text>
+  </g>
+  <g class="kn" data-layer="evidence" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 5: Evidence and observability">
+    <rect x="325" y="250" width="250" height="100" rx="14"/>
+    <circle cx="355" cy="282" r="16"/><text class="kn-num" x="355" y="288" text-anchor="middle">5</text>
+    <text class="kn-title" x="383" y="284"><tspan x="383" dy="0">Evidence &amp;</tspan><tspan x="383" dy="25">observability</tspan></text>
+    <text class="kn-sub" x="383" y="338">traceable proof</text>
+  </g>
+  <g class="kn" data-layer="review" tabindex="0" role="button" aria-pressed="false" aria-label="Layer 6: Review, resilience, improvement">
+    <rect x="20" y="250" width="250" height="100" rx="14"/>
+    <circle cx="50" cy="282" r="16"/><text class="kn-num" x="50" y="288" text-anchor="middle">6</text>
+    <text class="kn-title" x="78" y="284"><tspan x="78" dy="0">Review &amp;</tspan><tspan x="78" dy="25">resilience</tspan></text>
+    <text class="kn-sub" x="78" y="338">closing the loop</text>
+  </g>
+  <text class="kn-path" x="450" y="398" text-anchor="middle">Stabilize → Standardize → Automate → Optimize</text>
+</svg>
+            <div class="layer-tabs" role="group" aria-label="Select a Keystone layer">
+          <button type="button" class="layer-tab" data-layer="intent" aria-pressed="false"><span class="tab-n">1</span>Intent</button>
+          <button type="button" class="layer-tab" data-layer="policy" aria-pressed="false"><span class="tab-n">2</span>Knowledge and policy</button>
+          <button type="button" class="layer-tab" data-layer="platforms" aria-pressed="false"><span class="tab-n">3</span>Secure platforms and services</button>
+          <button type="button" class="layer-tab" data-layer="workflow" aria-pressed="false"><span class="tab-n">4</span>Workflow orchestration</button>
+          <button type="button" class="layer-tab" data-layer="evidence" aria-pressed="false"><span class="tab-n">5</span>Evidence and observability</button>
+          <button type="button" class="layer-tab" data-layer="review" aria-pressed="false"><span class="tab-n">6</span>Review, resilience, improvement</button>
+            </div>
+          </div>
+          <div class="kn-panel" aria-live="polite">
+
+          <article class="layer-detail" id="layer-intent" data-layer="intent" aria-labelledby="layer-intent-h">
+            <p class="eyebrow">Layer 1 of 6 · <span class="chip">Visibility</span></p>
+            <h3 id="layer-intent-h" tabindex="-1">Intent</h3>
+            <p class="lede">Every system starts with what the organization needs, who owns it, and what “healthy” means. Keystone treats intent as an explicit input, not an assumption buried in tooling.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Name the owner and the outcome before choosing the tool.</li><li>Write expectations so they can be checked later.</li><li>Keep intent separate from execution authority.</li></ul>
+            <p class="fine">This layer is a framing step rather than a code artifact, so no demo maps to it directly. Every demo below does begin by stating its boundary.</p>
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+
+          <article class="layer-detail" id="layer-policy" data-layer="policy" aria-labelledby="layer-policy-h">
+            <p class="eyebrow">Layer 2 of 6 · <span class="chip">Policy</span> <span class="chip">Visibility</span></p>
+            <h3 id="layer-policy-h" tabindex="-1">Knowledge and policy</h3>
+            <p class="lede">Expectations become documented, reviewable controls and runbooks. Knowledge reaches people and AI systems through explicit publication rules, not by default.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Publish only what is explicitly approved; default to deny.</li><li>Treat unknown visibility as not authorized.</li><li>Bind every answer to a source ID and revision.</li><li>Express policy as tests that can fail.</li></ul>
+            
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+
+          <article class="layer-detail" id="layer-platforms" data-layer="platforms" aria-labelledby="layer-platforms-h">
+            <p class="eyebrow">Layer 3 of 6 · <span class="chip">Enforcement</span></p>
+            <h3 id="layer-platforms-h" tabindex="-1">Secure platforms and services</h3>
+            <p class="lede">Identity, access, security and approval boundaries are applied consistently where services meet callers — not re-invented in each integration.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Authenticate callers and validate every input to a bound.</li><li>Follow no redirects; accept no caller-supplied URLs.</li><li>Read-only by default; no write or execute surface without separate review.</li><li>Keep liveness, readiness and contract endpoints distinct.</li></ul>
+            
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+
+          <article class="layer-detail" id="layer-workflow" data-layer="workflow" aria-labelledby="layer-workflow-h">
+            <p class="eyebrow">Layer 4 of 6 · <span class="chip">Automation</span></p>
+            <h3 id="layer-workflow-h" tabindex="-1">Workflow orchestration</h3>
+            <p class="lede">Repeatable work is automated without hiding failure or bypassing authority. Every path ends in an explicit, inspectable outcome.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Normalize and bound input before any work starts.</li><li>Fail closed: invalid responses are rejected, not repaired silently.</li><li>Imports are inactive; activation is a deliberate act.</li><li>Separate analysis from consequential execution.</li></ul>
+            
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+
+          <article class="layer-detail" id="layer-evidence" data-layer="evidence" aria-labelledby="layer-evidence-h">
+            <p class="eyebrow">Layer 5 of 6 · <span class="chip">Audit</span> <span class="chip">Visibility</span></p>
+            <h3 id="layer-evidence-h" tabindex="-1">Evidence and observability</h3>
+            <p class="lede">Source, trace, decision and outcome evidence is preserved, and service health is measurable. Claims are backed by artifacts a reviewer can regenerate.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Carry trace IDs, source revisions and content hashes end to end.</li><li>Expose health, readiness and metrics as first-class endpoints.</li><li>Generate reproducible, credential-free evidence.</li><li>Mark synthetic and untrusted data as such.</li></ul>
+            
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+
+          <article class="layer-detail" id="layer-review" data-layer="review" aria-labelledby="layer-review-h">
+            <p class="eyebrow">Layer 6 of 6 · <span class="chip">Resilience</span> <span class="chip">Improvement</span></p>
+            <h3 id="layer-review-h" tabindex="-1">Review, resilience, improvement</h3>
+            <p class="lede">Telemetry and review feed back into intent. Systems are designed for recovery and degraded operation, and quality gates prevent silent regression.</p>
+            <h4>Public-safe design principles</h4>
+            <ul class="principles"><li>Fail the run when quality drops below an accepted baseline.</li><li>Prove recovery by exercising it, not by assuming it.</li><li>Feed review findings back into policy and intent.</li><li>Prefer deterministic checks to subjective ones.</li></ul>
+            
+            <h4>Proof in this repository set</h4>
+            <ul class="related related-demos" data-related="demo"><li class="fine none">None mapped to this layer.</li></ul>
+            <h4>Planned flagship patterns</h4>
+            <ul class="related related-planned" data-related="planned"><li class="fine none">None mapped to this layer.</li></ul>
+          </article>
+          </div>
+        </div>
+
+        <h3 class="sub">Seven public principles</h3>
+        <ul class="principle-row"><li>Visibility</li><li>Policy</li><li>Enforcement</li><li>Automation</li><li>Audit</li><li>Resilience</li><li>Improvement</li></ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="proof" aria-labelledby="proof-h">
+      <div class="wrap">
+        <p class="eyebrow">Public proof</p>
+        <h2 id="proof-h">Four demos you can read, run and test</h2>
+        <p class="lede">Each repository uses synthetic data, states its read/write boundary, and includes validation you can reproduce. Select a layer above to highlight the demos that prove it.</p>
+        <div class="cards cards-2">
+
+        <article class="card demo-card" id="demo-mcp-operations-context-demo" data-card data-title="MCP Operations Context Demo" data-href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" data-layers="policy platforms">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/mcp-operations-context-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for MCP Operations Context Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/mcp-operations-context-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Read-only</span><span class="badge">MIT</span></div>
+            <h3>MCP Operations Context Demo</h3>
+            <p>A minimal, read-only Model Context Protocol server over synthetic operational documents. Three public tools — <code>context_snapshot</code>, <code>search</code> and <code>fetch_document</code> — with bounded arguments, revision-bound fetch and content hashes. No write, delete, execute, approval, credential or arbitrary-URL tool exists.</p>
+            <ul class="proves"><li>Read-only tool design with bounded, validated arguments</li><li>Source ID, revision and content-hash provenance</li><li>Conservative ACL-aware publication: unknown visibility is not authorization</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>MCP SDK 1.x</li><li>pytest</li><li>SHA-256 provenance</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="platforms"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-api-bridge-health-demo" data-card data-title="API Bridge Health Demo" data-href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" data-layers="platforms evidence">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/api-bridge-health-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for API Bridge Health Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/api-bridge-health-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Bounded reads</span><span class="badge">MIT</span></div>
+            <h3>API Bridge Health Demo</h3>
+            <p>A production-shaped FastAPI bridge over synthetic upstream data. Health, readiness, version, schema and Prometheus metrics endpoints plus one bounded, read-only context endpoint with bearer auth, retries, timeouts, trace IDs, source provenance and response hashing.</p>
+            <ul class="proves"><li>Liveness vs. readiness vs. contract endpoints</li><li>No redirects and no caller-supplied URLs; size-bounded, redacted responses</li><li>Trace IDs and provenance on every answer</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>Prometheus</li><li>Docker Compose</li><li>pytest</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="platforms"></a><a href="#keystone" data-layer-link="evidence"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-n8n-ai-workflow-demo" data-card data-title="n8n AI Workflow Demo" data-href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" data-layers="workflow evidence">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/n8n-ai-workflow-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for n8n AI Workflow Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/n8n-ai-workflow-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Fail-closed</span><span class="badge">MIT</span></div>
+            <h3>n8n AI Workflow Demo</h3>
+            <p>A reproducible orchestration pattern: bounded webhook intake, input normalization, a synthetic read-only service call, strict response validation, fail-closed branching and source-attributed evidence. The committed workflow export stays inactive on import.</p>
+            <ul class="proves"><li>Accepted, rejected-input and invalid-response paths all terminate explicitly</li><li>Trace, execution, revision and hash identifiers survive the whole path</li><li>Runtime evidence regenerates locally with no credentials or hosted model</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>n8n</li><li>Python</li><li>Docker Compose</li><li>GitHub Actions</li><li>Workflow validation scripts</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="workflow"></a><a href="#keystone" data-layer-link="evidence"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-ai-prompt-eval-harness" data-card data-title="AI Prompt Evaluation Harness" data-href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" data-layers="policy evidence review">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/ai-prompt-eval-harness.png" width="1280" height="640" loading="lazy" alt="Social preview card for AI Prompt Evaluation Harness">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/ai-prompt-eval-harness.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Deterministic</span><span class="badge">MIT</span></div>
+            <h3>AI Prompt Evaluation Harness</h3>
+            <p>A deterministic harness that checks AI outputs against explicit operational contracts: source attribution, read-only posture, abstention when evidence is missing, forbidden action claims, structured-output keys, length bounds and baseline regression gates. Synthetic prompts and candidate outputs only.</p>
+            <ul class="proves"><li>Policy expectations expressed as reviewable JSON test cases</li><li>Exits nonzero when any required case or regression gate fails</li><li>Machine-readable report plus a reviewer-friendly summary</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>JSON test cases</li><li>pytest</li><li>Markdown reports</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="evidence"></a><a href="#keystone" data-layer-link="review"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap" aria-labelledby="roadmap-h">
+      <div class="wrap">
+        <p class="eyebrow">Roadmap</p>
+        <h2 id="roadmap-h">Next flagship patterns <span class="soft">(planned)</span></h2>
+        <p class="lede">Four reference patterns are being prepared for public release. They are described here conceptually so you know the direction; none is published yet, and each will follow the same publication policy as the demos above.</p>
+        <div class="cards cards-4">
+
+        <article class="card planned-card" id="planned-pi-ingress" data-card data-title="Pi 4 Client Ingress-Relay Reference Appliance" data-layers="platforms">
+          <div class="planned-head"><span class="slot-no">01</span><span class="badge badge-planned">Planned / Coming soon</span></div>
+          <h3>Pi 4 Client Ingress-Relay Reference Appliance</h3>
+          <p>A small, low-power appliance pattern for reaching a client site without opening inbound ports: an outbound-only WireGuard tunnel, a systemd watchdog for self-recovery, printable enclosure CAD/STL files and an operator runbook.</p>
+          <ul class="proves"><li>Outbound-only WireGuard pattern</li><li>systemd watchdog and recovery behavior</li><li>Enclosure CAD / STL</li><li>Runbook and acceptance checklist</li></ul>
+          <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="platforms"></a></p>
+          <p class="fine">Concept only. No repository, release date or implementation is published yet.</p>
+        </article>
+
+        <article class="card planned-card" id="planned-governed-mcp" data-card data-title="Governed MCP Hub Pattern" data-layers="policy platforms">
+          <div class="planned-head"><span class="slot-no">02</span><span class="badge badge-planned">Planned / Coming soon</span></div>
+          <h3>Governed MCP Hub Pattern</h3>
+          <p>A reference pattern for exposing tools to AI clients through one governed hub rather than many ad-hoc integrations: a tool registry, per-client allowlists and read-only defaults, with consequential actions kept behind separate approval.</p>
+          <ul class="proves"><li>Tool registry with explicit contracts</li><li>Per-client allowlists</li><li>Read-only by default</li><li>Synthetic tools only</li></ul>
+          <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="platforms"></a></p>
+          <p class="fine">Concept only. No repository, release date or implementation is published yet.</p>
+        </article>
+
+        <article class="card planned-card" id="planned-grafana" data-card data-title="Grafana Observability-as-Code Pack" data-layers="evidence">
+          <div class="planned-head"><span class="slot-no">03</span><span class="badge badge-planned">Planned / Coming soon</span></div>
+          <h3>Grafana Observability-as-Code Pack</h3>
+          <p>Dashboards and data-source provisioning as reviewable code: provisioning JSON/YAML, a synthetic data generator so every panel renders without real telemetry, and notes on structuring panels around service health and evidence.</p>
+          <ul class="proves"><li>Provisioning JSON / YAML</li><li>Synthetic data for every panel</li><li>Dashboards as reviewed code</li><li>One-command local preview</li></ul>
+          <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="evidence"></a></p>
+          <p class="fine">Concept only. No repository, release date or implementation is published yet.</p>
+        </article>
+
+        <article class="card planned-card" id="planned-restore-proof" data-card data-title="Restore-Proof Backup Pattern" data-layers="review">
+          <div class="planned-head"><span class="slot-no">04</span><span class="badge badge-planned">Planned / Coming soon</span></div>
+          <h3>Restore-Proof Backup Pattern</h3>
+          <p>A backup is only proven when a restore has been exercised. This pattern pairs age-encrypted dumps with a recovery-gate checklist, so “backed up” means “restored and verified”, using synthetic databases.</p>
+          <ul class="proves"><li>age-encrypted dumps</li><li>Recovery-gate checklist</li><li>Restore verification evidence</li><li>Synthetic datasets</li></ul>
+          <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="review"></a></p>
+          <p class="fine">Concept only. No repository, release date or implementation is published yet.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="boundary" aria-labelledby="boundary-h">
+      <div class="wrap">
+        <p class="eyebrow">Publication boundary</p>
+        <h2 id="boundary-h">Public proof, private operations</h2>
+        <p class="lede">Real engineering patterns can be shown without exposing real systems. Nexarion publishes sanitized demonstrations on synthetic data; production implementation, client work and internal infrastructure remain private and authoritative.</p>
+
+        <div class="split">
+          <div class="panel panel-public">
+            <h3>What is published</h3>
+            <ul>
+              <li>Synthetic, generated or explicitly approved public data</li>
+              <li>Sanitized architecture and design patterns</li>
+              <li>Tests, validation and reproducible evidence</li>
+              <li>README, license, security guidance and <code>.env.example</code> where configuration is needed</li>
+              <li>A clearly stated read / write / execution boundary</li>
+            </ul>
+          </div>
+          <div class="panel panel-private">
+            <h3>What is never published</h3>
+            <ul>
+              <li>Client data, identities, contracts or correspondence</li>
+              <li>Credentials, tokens, tenant identifiers or private endpoints</li>
+              <li>Network diagrams, host inventories or infrastructure topology</li>
+              <li>Production exports, private repository history or proprietary implementation</li>
+              <li>Unpublished Keystone specifications and project taxonomy</li>
+              <li>Live integrations with consequential write, payment, identity or security authority</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub">How proof is shown safely</h3>
+        <ol class="steps">
+          <li><strong>Extract the pattern, not the system.</strong> A real design decision — bounded reads, fail-closed validation, restore proof — is rebuilt from scratch against synthetic data.</li>
+          <li><strong>Review before release.</strong> Scan for credentials and private identifiers, inspect repository history and not only the current tree, verify screenshots and examples are synthetic, and run tests and static validation.</li>
+          <li><strong>Make the claim checkable.</strong> Every public repository ships tests or regenerable evidence appropriate to what it claims, and records its approved public scope.</li>
+          <li><strong>Keep authority narrow.</strong> Public demos are read-only or fail-closed. Licenses apply only to files intentionally published, never to private systems, client material, branding or unpublished specifications.</li>
+        </ol>
+
+        <p class="doc-links">Controlling documents:
+          <a href="https://github.com/Nexarion-Technologies/.github/blob/main/PUBLICATION_POLICY.md" rel="noopener">Publication policy</a> ·
+          <a href="https://github.com/Nexarion-Technologies/.github/blob/main/GOVERNANCE.md" rel="noopener">Governance</a> ·
+          <a href="https://github.com/Nexarion-Technologies/.github/blob/main/SECURITY.md" rel="noopener">Security</a> ·
+          <a href="https://github.com/Nexarion-Technologies/.github/blob/main/INTELLECTUAL_PROPERTY_NOTICE.md" rel="noopener">IP notice</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="wrap contact">
+        <div>
+          <h2 id="contact-h">Work with Nexarion</h2>
+          <p class="lede">Nexarion is owner-led and open to partnerships, project collaborations, contributors and employment arrangements when roles, ownership and intellectual-property boundaries are explicit.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://www.nexariontechnologies.com/" rel="noopener">nexariontechnologies.com ↗</a>
+          <a class="btn btn-ghost" href="mailto:info@nexarion.tech">info@nexarion.tech</a>
+          <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies" rel="noopener">GitHub organization ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-year>2026</span> Nexarion Technologies, LLC. Public repositories use synthetic data and sanitized architecture; repository licenses apply only to the files published in each repository.</p>
+    </div>
+  </footer>
+  <noscript><style>.nav{display:flex!important}.nav-toggle{display:none!important}</style></noscript>
+</body>
+</html>
