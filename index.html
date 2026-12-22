@@ -23,8 +23,8 @@
       <a class="brand" href="#top" aria-label="Nexarion Technologies engineering proof — top"><span class="mark" aria-hidden="true"></span><span>Nexarion <em>Proof</em></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="nav" aria-label="Primary">
-        <a href="#keystone">Keystone</a>
         <a href="#proof">Proof</a>
+        <a href="#keystone">Keystone</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#boundary">Boundary</a>
         <a class="nav-cta" href="https://github.com/Nexarion-Technologies" rel="noopener">GitHub ↗</a>
@@ -40,8 +40,8 @@
           <h1>Operations that behave like a system, <span class="accent">shown with evidence.</span></h1>
           <p class="lede">A public, inspectable look at how Nexarion designs controlled automation: the Keystone operating model, four runnable demos, and an explicit boundary between what is published and what stays private.</p>
           <div class="cta">
-            <a class="btn btn-primary" href="#keystone">Explore Keystone</a>
-            <a class="btn btn-ghost" href="#proof">See the proof</a>
+            <a class="btn btn-primary" href="#proof">See the proof</a>
+            <a class="btn btn-ghost" href="#keystone">Explore Keystone</a>
           </div>
         </div>
         <aside class="ledger" aria-label="Illustrative publication contract">
@@ -59,6 +59,80 @@
         <div role="listitem"><strong>100%</strong><span>synthetic data</span></div>
         <div role="listitem"><strong>MIT</strong><span>licensed demo code</span></div>
         <div role="listitem"><strong>Read-only</strong><span>public authority by default</span></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="proof" aria-labelledby="proof-h">
+      <div class="wrap">
+        <p class="eyebrow">Public proof</p>
+        <h2 id="proof-h">Four demos you can read, run and test</h2>
+        <p class="lede">Each repository uses synthetic data, states its read/write boundary, and includes validation you can reproduce. Select a layer in Keystone below to highlight the demos that prove it.</p>
+        <div class="cards cards-2">
+
+        <article class="card demo-card" id="demo-mcp-operations-context-demo" data-card data-title="MCP Operations Context Demo" data-href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" data-layers="policy platforms">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/mcp-operations-context-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for MCP Operations Context Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/mcp-operations-context-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Read-only</span><span class="badge">MIT</span></div>
+            <h3>MCP Operations Context Demo</h3>
+            <p>A minimal, read-only Model Context Protocol server over synthetic operational documents. Three public tools — <code>context_snapshot</code>, <code>search</code> and <code>fetch_document</code> — with bounded arguments, revision-bound fetch and content hashes. No write, delete, execute, approval, credential or arbitrary-URL tool exists.</p>
+            <ul class="proves"><li>Read-only tool design with bounded, validated arguments</li><li>Source ID, revision and content-hash provenance</li><li>Conservative ACL-aware publication: unknown visibility is not authorization</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>MCP SDK 1.x</li><li>pytest</li><li>SHA-256 provenance</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="platforms"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-api-bridge-health-demo" data-card data-title="API Bridge Health Demo" data-href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" data-layers="platforms evidence">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/api-bridge-health-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for API Bridge Health Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/api-bridge-health-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Bounded reads</span><span class="badge">MIT</span></div>
+            <h3>API Bridge Health Demo</h3>
+            <p>A production-shaped FastAPI bridge over synthetic upstream data. Health, readiness, version, schema and Prometheus metrics endpoints plus one bounded, read-only context endpoint with bearer auth, retries, timeouts, trace IDs, source provenance and response hashing.</p>
+            <ul class="proves"><li>Liveness vs. readiness vs. contract endpoints</li><li>No redirects and no caller-supplied URLs; size-bounded, redacted responses</li><li>Trace IDs and provenance on every answer</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>Prometheus</li><li>Docker Compose</li><li>pytest</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="platforms"></a><a href="#keystone" data-layer-link="evidence"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-n8n-ai-workflow-demo" data-card data-title="n8n AI Workflow Demo" data-href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" data-layers="workflow evidence">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/n8n-ai-workflow-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for n8n AI Workflow Demo">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/n8n-ai-workflow-demo.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Fail-closed</span><span class="badge">MIT</span></div>
+            <h3>n8n AI Workflow Demo</h3>
+            <p>A reproducible orchestration pattern: bounded webhook intake, input normalization, a synthetic read-only service call, strict response validation, fail-closed branching and source-attributed evidence. The committed workflow export stays inactive on import.</p>
+            <ul class="proves"><li>Accepted, rejected-input and invalid-response paths all terminate explicitly</li><li>Trace, execution, revision and hash identifiers survive the whole path</li><li>Runtime evidence regenerates locally with no credentials or hosted model</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>n8n</li><li>Python</li><li>Docker Compose</li><li>GitHub Actions</li><li>Workflow validation scripts</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="workflow"></a><a href="#keystone" data-layer-link="evidence"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card demo-card" id="demo-ai-prompt-eval-harness" data-card data-title="AI Prompt Evaluation Harness" data-href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" data-layers="policy evidence review">
+          <figure class="shot" data-slot="social-preview">
+            <img src="assets/brand/ai-prompt-eval-harness.png" width="1280" height="640" loading="lazy" alt="Social preview card for AI Prompt Evaluation Harness">
+            <figcaption><span>Reserved: social preview</span> <code>assets/brand/ai-prompt-eval-harness.png</code> · 1280×640</figcaption>
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Deterministic</span><span class="badge">MIT</span></div>
+            <h3>AI Prompt Evaluation Harness</h3>
+            <p>A deterministic harness that checks AI outputs against explicit operational contracts: source attribution, read-only posture, abstention when evidence is missing, forbidden action claims, structured-output keys, length bounds and baseline regression gates. Synthetic prompts and candidate outputs only.</p>
+            <ul class="proves"><li>Policy expectations expressed as reviewable JSON test cases</li><li>Exits nonzero when any required case or regression gate fails</li><li>Machine-readable report plus a reviewer-friendly summary</li></ul>
+            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>JSON test cases</li><li>pytest</li><li>Markdown reports</li></ul>
+            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="evidence"></a><a href="#keystone" data-layer-link="review"></a></p>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        </div>
       </div>
     </section>
 
@@ -214,79 +288,6 @@
       </div>
     </section>
 
-    <section class="section alt" id="proof" aria-labelledby="proof-h">
-      <div class="wrap">
-        <p class="eyebrow">Public proof</p>
-        <h2 id="proof-h">Four demos you can read, run and test</h2>
-        <p class="lede">Each repository uses synthetic data, states its read/write boundary, and includes validation you can reproduce. Select a layer above to highlight the demos that prove it.</p>
-        <div class="cards cards-2">
-
-        <article class="card demo-card" id="demo-mcp-operations-context-demo" data-card data-title="MCP Operations Context Demo" data-href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" data-layers="policy platforms">
-          <figure class="shot" data-slot="social-preview">
-            <img src="assets/brand/mcp-operations-context-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for MCP Operations Context Demo">
-            <figcaption><span>Reserved: social preview</span> <code>assets/brand/mcp-operations-context-demo.png</code> · 1280×640</figcaption>
-          </figure>
-          <div class="card-body">
-            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Read-only</span><span class="badge">MIT</span></div>
-            <h3>MCP Operations Context Demo</h3>
-            <p>A minimal, read-only Model Context Protocol server over synthetic operational documents. Three public tools — <code>context_snapshot</code>, <code>search</code> and <code>fetch_document</code> — with bounded arguments, revision-bound fetch and content hashes. No write, delete, execute, approval, credential or arbitrary-URL tool exists.</p>
-            <ul class="proves"><li>Read-only tool design with bounded, validated arguments</li><li>Source ID, revision and content-hash provenance</li><li>Conservative ACL-aware publication: unknown visibility is not authorization</li></ul>
-            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>MCP SDK 1.x</li><li>pytest</li><li>SHA-256 provenance</li></ul>
-            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="platforms"></a></p>
-            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="card demo-card" id="demo-api-bridge-health-demo" data-card data-title="API Bridge Health Demo" data-href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" data-layers="platforms evidence">
-          <figure class="shot" data-slot="social-preview">
-            <img src="assets/brand/api-bridge-health-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for API Bridge Health Demo">
-            <figcaption><span>Reserved: social preview</span> <code>assets/brand/api-bridge-health-demo.png</code> · 1280×640</figcaption>
-          </figure>
-          <div class="card-body">
-            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Bounded reads</span><span class="badge">MIT</span></div>
-            <h3>API Bridge Health Demo</h3>
-            <p>A production-shaped FastAPI bridge over synthetic upstream data. Health, readiness, version, schema and Prometheus metrics endpoints plus one bounded, read-only context endpoint with bearer auth, retries, timeouts, trace IDs, source provenance and response hashing.</p>
-            <ul class="proves"><li>Liveness vs. readiness vs. contract endpoints</li><li>No redirects and no caller-supplied URLs; size-bounded, redacted responses</li><li>Trace IDs and provenance on every answer</li></ul>
-            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>Prometheus</li><li>Docker Compose</li><li>pytest</li></ul>
-            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="platforms"></a><a href="#keystone" data-layer-link="evidence"></a></p>
-            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="card demo-card" id="demo-n8n-ai-workflow-demo" data-card data-title="n8n AI Workflow Demo" data-href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" data-layers="workflow evidence">
-          <figure class="shot" data-slot="social-preview">
-            <img src="assets/brand/n8n-ai-workflow-demo.png" width="1280" height="640" loading="lazy" alt="Social preview card for n8n AI Workflow Demo">
-            <figcaption><span>Reserved: social preview</span> <code>assets/brand/n8n-ai-workflow-demo.png</code> · 1280×640</figcaption>
-          </figure>
-          <div class="card-body">
-            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Fail-closed</span><span class="badge">MIT</span></div>
-            <h3>n8n AI Workflow Demo</h3>
-            <p>A reproducible orchestration pattern: bounded webhook intake, input normalization, a synthetic read-only service call, strict response validation, fail-closed branching and source-attributed evidence. The committed workflow export stays inactive on import.</p>
-            <ul class="proves"><li>Accepted, rejected-input and invalid-response paths all terminate explicitly</li><li>Trace, execution, revision and hash identifiers survive the whole path</li><li>Runtime evidence regenerates locally with no credentials or hosted model</li></ul>
-            <ul class="stack" aria-label="Tech stack"><li>n8n</li><li>Python</li><li>Docker Compose</li><li>GitHub Actions</li><li>Workflow validation scripts</li></ul>
-            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="workflow"></a><a href="#keystone" data-layer-link="evidence"></a></p>
-            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="card demo-card" id="demo-ai-prompt-eval-harness" data-card data-title="AI Prompt Evaluation Harness" data-href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" data-layers="policy evidence review">
-          <figure class="shot" data-slot="social-preview">
-            <img src="assets/brand/ai-prompt-eval-harness.png" width="1280" height="640" loading="lazy" alt="Social preview card for AI Prompt Evaluation Harness">
-            <figcaption><span>Reserved: social preview</span> <code>assets/brand/ai-prompt-eval-harness.png</code> · 1280×640</figcaption>
-          </figure>
-          <div class="card-body">
-            <div class="badges"><span class="badge badge-synth">Synthetic data only</span><span class="badge">Deterministic</span><span class="badge">MIT</span></div>
-            <h3>AI Prompt Evaluation Harness</h3>
-            <p>A deterministic harness that checks AI outputs against explicit operational contracts: source attribution, read-only posture, abstention when evidence is missing, forbidden action claims, structured-output keys, length bounds and baseline regression gates. Synthetic prompts and candidate outputs only.</p>
-            <ul class="proves"><li>Policy expectations expressed as reviewable JSON test cases</li><li>Exits nonzero when any required case or regression gate fails</li><li>Machine-readable report plus a reviewer-friendly summary</li></ul>
-            <ul class="stack" aria-label="Tech stack"><li>Python</li><li>JSON test cases</li><li>pytest</li><li>Markdown reports</li></ul>
-            <p class="layer-links"><span>Keystone layers:</span> <a href="#keystone" data-layer-link="policy"></a><a href="#keystone" data-layer-link="evidence"></a><a href="#keystone" data-layer-link="review"></a></p>
-            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        </div>
-      </div>
-    </section>
 
     <section class="section" id="roadmap" aria-labelledby="roadmap-h">
       <div class="wrap">
