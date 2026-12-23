@@ -52,7 +52,7 @@ A user/organization Pages site must live in a **public** repository named `nexar
 1. In **Settings → Pages → Custom domain**, enter `proof.nexariontechnologies.com` and save. (With the Actions deployment the `CNAME` file is optional; `CNAME.example` is provided if you prefer to keep the domain in the repository: rename it to `CNAME` and add it to the staging step in `pages.yml`.)
 2. In Cloudflare DNS, add **CNAME `proof` → `nexarion-technologies.github.io`**, with proxy status **DNS only** (grey cloud) until GitHub has issued the certificate.
 3. When GitHub reports the DNS check passed, enable **Enforce HTTPS**. You may then switch the Cloudflare record to proxied (set SSL/TLS mode to **Full (strict)**).
-4. Update the `og:image` URL in `index.html` to the final domain.
+4. The canonical, `og:url` and `og:image` URLs in `index.html` already point at the production mount, `https://www.nexariontechnologies.com/proof/` (edge nginx reverse proxy to this Pages site).
 5. Consider verifying the domain at the organization level (Settings → Pages → Add a domain) to prevent subdomain takeover.
 
 ## Brand assets
