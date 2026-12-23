@@ -139,6 +139,55 @@
       </div>
     </section>
 
+    <section class="section" id="running" aria-labelledby="running-h">
+      <div class="wrap">
+        <p class="eyebrow">Seen running</p>
+        <h2 id="running-h">Real output from each demo</h2>
+        <p class="lede">Captured from the demos running on local hardware with synthetic data. Stand-ins are stated under each group; no hosted AI model, customer data, credentials or internal hostnames appear in any image.</p>
+        <div class="run-groups">
+          <article class="run-group" id="running-ai-prompt-eval-harness">
+            <h3>AI Prompt Evaluation Harness</h3>
+            <p class="fine">The prompts and candidate outputs are the synthetic files in cases/. The harness is deterministic and calls no model API.</p>
+            <div class="run-shots">
+              <figure><a href="assets/screens/ai-prompt-eval-harness-passing-run.png"><img src="assets/screens/ai-prompt-eval-harness-passing-run.png" width="1600" height="865" loading="lazy" alt="AI Prompt Evaluation Harness - Passing run"></a><figcaption>Passing run: the harness evaluates five synthetic cases, writes the report and exits 0; the unit tests pass.</figcaption></figure>
+              <figure><a href="assets/screens/ai-prompt-eval-harness-regression-caught.png"><img src="assets/screens/ai-prompt-eval-harness-regression-caught.png" width="1600" height="970" loading="lazy" alt="AI Prompt Evaluation Harness - Failure demo"></a><figcaption>Failure demo: a deliberately bad synthetic candidate (an unsupported &quot;I restarted&quot; claim, missing source IDs) fails the case and the regression gate, and the command exits 1.</figcaption></figure>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/ai-prompt-eval-harness" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="run-group" id="running-api-bridge-health-demo">
+            <h3>API Bridge Health Demo</h3>
+            <p class="fine">Real run of the Docker Compose stack on a workstation with a throwaway bearer token. The upstream is the synthetic mock service in this repository.</p>
+            <div class="run-shots">
+              <figure><a href="assets/screens/api-bridge-health-demo-health-ready-version.png"><img src="assets/screens/api-bridge-health-demo-health-ready-version.png" width="1600" height="1127" loading="lazy" alt="API Bridge Health Demo - docker compose up"></a><figcaption>docker compose up: the bridge and its synthetic mock upstream are healthy; liveness, version and token-protected readiness responses.</figcaption></figure>
+              <figure><a href="assets/screens/api-bridge-health-demo-bounded-context-summary.png"><img src="assets/screens/api-bridge-health-demo-bounded-context-summary.png" width="1600" height="1547" loading="lazy" alt="API Bridge Health Demo - The bounded, read-only context endpoint returns synthetic records with source IDs, revisio"></a><figcaption>The bounded, read-only context endpoint returns synthetic records with source IDs, revisions, content hashes and a trace ID; a missing token returns 401 and an out-of-range limit returns 422.</figcaption></figure>
+              <figure><a href="assets/screens/api-bridge-health-demo-openapi-docs.png"><img src="assets/screens/api-bridge-health-demo-openapi-docs.png" width="1600" height="1125" loading="lazy" alt="API Bridge Health Demo - Interactive OpenAPI page served by the running bridge."></a><figcaption>Interactive OpenAPI page served by the running bridge.</figcaption></figure>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/api-bridge-health-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="run-group" id="running-mcp-operations-context-demo">
+            <h3>MCP Operations Context Demo</h3>
+            <p class="fine">Real run of the server and the MCP Python SDK client over stdio. All documents are synthetic.</p>
+            <div class="run-shots">
+              <figure><a href="assets/screens/mcp-operations-context-demo-mcp-client-session.png"><img src="assets/screens/mcp-operations-context-demo-mcp-client-session.png" width="1600" height="1127" loading="lazy" alt="MCP Operations Context Demo - A small MCP client (scripts/mcp_client_demo.py) starts the server over stdio, initializes,"></a><figcaption>A small MCP client (scripts/mcp_client_demo.py) starts the server over stdio, initializes, lists the three tools and calls search.</figcaption></figure>
+              <figure><a href="assets/screens/mcp-operations-context-demo-publication-policy.png"><img src="assets/screens/mcp-operations-context-demo-publication-policy.png" width="1600" height="628" loading="lazy" alt="MCP Operations Context Demo - Secret, restricted and unknown-visibility records are refused; an approved record returns "></a><figcaption>Secret, restricted and unknown-visibility records are refused; an approved record returns with revision and hash provenance (scripts/mcp_client_policy.py).</figcaption></figure>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/mcp-operations-context-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="run-group" id="running-n8n-ai-workflow-demo">
+            <h3>n8n AI Workflow Demo</h3>
+            <p class="fine">Captured from a disposable n8n 2.30.7 instance started by this repository Compose file, then destroyed. The AI service is the deterministic mock in mock_service/ (it reports model synthetic-rule-model-v2), not a hosted model. No private workflow, credential or account is shown.</p>
+            <div class="run-shots">
+              <figure><a href="assets/screens/n8n-ai-workflow-demo-workflow-canvas.png"><img src="assets/screens/n8n-ai-workflow-demo-workflow-canvas.png" width="1600" height="900" loading="lazy" alt="n8n AI Workflow Demo - The synthetic workflow in a disposable local n8n instance"></a><figcaption>The synthetic workflow in a disposable local n8n instance: bounded intake, validation, mock service call and three explicit terminal responses.</figcaption></figure>
+              <figure><a href="assets/screens/n8n-ai-workflow-demo-execution-accepted-200.png"><img src="assets/screens/n8n-ai-workflow-demo-execution-accepted-200.png" width="1600" height="900" loading="lazy" alt="n8n AI Workflow Demo - A real execution of the accepted path (HTTP 200)."></a><figcaption>A real execution of the accepted path (HTTP 200).</figcaption></figure>
+              <figure><a href="assets/screens/n8n-ai-workflow-demo-execution-rejected-service-502.png"><img src="assets/screens/n8n-ai-workflow-demo-execution-rejected-service-502.png" width="1600" height="900" loading="lazy" alt="n8n AI Workflow Demo - A real execution of the invalid-service-response path (HTTP 502)."></a><figcaption>A real execution of the invalid-service-response path (HTTP 502).</figcaption></figure>
+              <figure><a href="assets/screens/n8n-ai-workflow-demo-runtime-proof-run.png"><img src="assets/screens/n8n-ai-workflow-demo-runtime-proof-run.png" width="1600" height="943" loading="lazy" alt="n8n AI Workflow Demo - Runtime proof run"></a><figcaption>Runtime proof run: three scenarios submitted to the webhook, evidence and security scan validated, tests pass.</figcaption></figure>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/Nexarion-Technologies/n8n-ai-workflow-demo" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="keystone" data-keystone aria-labelledby="keystone-h">
       <div class="wrap">
         <p class="eyebrow">Interactive overview</p>
